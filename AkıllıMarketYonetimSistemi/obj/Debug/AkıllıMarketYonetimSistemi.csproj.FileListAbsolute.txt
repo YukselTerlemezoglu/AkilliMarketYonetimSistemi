@@ -1,0 +1,7 @@
+C:\Users\yukse\Desktop\Dersler\Nesne\AkıllıMarketYonetimSistemi\AkıllıMarketYonetimSistemi\bin\Debug\AkıllıMarketYonetimSistemi.exe.config
+C:\Users\yukse\Desktop\Dersler\Nesne\AkıllıMarketYonetimSistemi\AkıllıMarketYonetimSistemi\bin\Debug\AkıllıMarketYonetimSistemi.exe
+C:\Users\yukse\Desktop\Dersler\Nesne\AkıllıMarketYonetimSistemi\AkıllıMarketYonetimSistemi\bin\Debug\AkıllıMarketYonetimSistemi.pdb
+C:\Users\yukse\Desktop\Dersler\Nesne\AkıllıMarketYonetimSistemi\AkıllıMarketYonetimSistemi\obj\Debug\AkıllıMarketYonetimSistemi.csproj.AssemblyReference.cache
+C:\Users\yukse\Desktop\Dersler\Nesne\AkıllıMarketYonetimSistemi\AkıllıMarketYonetimSistemi\obj\Debug\AkıllıMarketYonetimSistemi.csproj.CoreCompileInputs.cache
+C:\Users\yukse\Desktop\Dersler\Nesne\AkıllıMarketYonetimSistemi\AkıllıMarketYonetimSistemi\obj\Debug\AkıllıMarketYonetimSistemi.exe
+C:\Users\yukse\Desktop\Dersler\Nesne\AkıllıMarketYonetimSistemi\AkıllıMarketYonetimSistemi\obj\Debug\AkıllıMarketYonetimSistemi.pdb
